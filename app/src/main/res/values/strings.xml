@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Silent Unlock</string>
+    <string name="service_status_active">سرویس فعال است</string>
+    <string name="service_status_inactive">سرویس غیرفعال است</string>
+    <string name="title_allowed_numbers">شماره‌های مجاز</string>
+    <string name="title_settings">تنظیمات اصلی</string>
+    <string name="title_history">تاریخچه فعال‌سازی</string>
+    
+    <string name="label_secret_code">کد مخفی پیامک</string>
+    <string name="hint_secret_code">مثلا: #unlock</string>
+    <string name="label_timer_duration">مدت زمان فعال بودن زنگ</string>
+    <string name="label_ring_volume">حجم صدای زنگ</string>
+    
+    <string name="btn_add_number">افزودن شماره جدید</string>
+    <string name="btn_save_settings">ذخیره تنظیمات</string>
+    <string name="btn_test_service">تست زنگ زدن (شبیه‌ساز)</string>
+    <string name="btn_clear_history">حذف کامل تاریخچه</string>
+    
+    <string name="msg_sms_permissions">برنامه برای دریافت پیامک‌ها به مجوز RECEIVE_SMS نیاز دارد.</string>
+    <string name="msg_dnd_permissions">برنامه برای تغییر حالت سکوت به مجوز دسترسی مزاحم نشوید نیاز دارد.</string>
+    <string name="msg_notification_permissions">برنامه برای نمایش اعلان‌های پس‌زمینه به مجوز نیاز دارد.</string>
+    <string name="msg_save_success">تنظیمات با موفقیت ذخیره شد.</string>
+    <string name="msg_security_setup">تنظیم رمز عبور / پین برای امنیت تنظیمات</string>
+    
+    <string name="widget_toggle_label">روشن / خاموش کردن Silent Unlock</string>
+</resources>

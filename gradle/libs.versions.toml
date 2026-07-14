@@ -1,0 +1,10 @@
+[versions]
+agp = "8.3.1"
+kotlin = "1.9.22"
+
+[libraries]
+# Handled in build.gradle.kts dependencies directly
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
